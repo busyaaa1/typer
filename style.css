@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Hegarty&family=Climate+Crisis&family=Gravitas+One&family=Kumar+One&family=Luckiest+Guy&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Source Code Pro", monospace;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  transition: 0.3s;
+}
+
+::selection {
+  background: #c280984a;
+  color: #FFF;
+  text-shadow: 0 0 10px #ff005d;
+  ;
+}
+
+.correct {
+  color: green;
+  font-weight: bold;
+}
+
+.wrong {
+  color: red;
+  font-weight: bold;
+}
+
+.default {
+  color: #0e1727;
+}
+
+#text span {
+  font-size: 25px;
+  margin: 1px;
+}
+
+body {
+  margin: 15px;
+  color: #0e1727;
+  background: linear-gradient(-45deg, #ff9a9e, #ffbdab, #ff9de3, #9a84ce);
+  background-size: 400% 400%;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: row;
+  animation: gradientFlow 15s ease infinite;
+  text-shadow: 0 0 6px #ff287788;
+}
+
+body.dark {
+  color: whitesmoke;
+  background: linear-gradient(-45deg, #0e041c, #0e1727, #050623, #100e16);
+  background-size: 400% 400%;
+  animation: gradientFlow 15s ease infinite;
+  text-shadow: 0 0 6px #9800388a;
+
+  span {
+    color: whitesmoke;
+  }
+
+  .correct {
+    color: rgb(0, 230, 0);
+    font-weight: bold;
+  }
+
+  .wrong {
+    color: red;
+    font-weight: bold;
+  }
+
+  button.theme {
+    background: linear-gradient(rgb(255, 183, 195), rgb(255, 178, 246));
+    font-size: 40px;
+    border: none;
+    padding: 5px;
+    border-radius: 15px;
+    margin: 15px 0 15px 0;
+    box-shadow:
+      0 0 15px rgb(255, 189, 248),
+      inset 0 0 15px rgb(234, 119, 222);
+      color: #0e1727;
+  }
+}
+
+button.theme {
+  background: linear-gradient(#0e1727, rgb(22, 35, 47));
+  font-size: 40px;
+  border: none;
+  padding: 5px;
+  border-radius: 15px;
+  margin: 15px 0 15px 0;
+  box-shadow:
+    0 0 15px rgba(196, 51, 222, 0.589),
+    inset 0 0 15px rgb(0, 0, 0);
+  color: whitesmoke;
+}
+
+.container {
+  margin: 40px 45px;
+  padding: 20px;
+  border-radius: 45px;
+  background-color: rgba(255, 255, 255, 0.434);
+  box-shadow: 0 0 100px rgb(255, 255, 255);
+}
+
+@keyframes gradientFlow {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
